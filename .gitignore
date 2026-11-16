@@ -1,2 +1,4 @@
 # Ignorar base de dados grande
-Base_dados/Base_M43_Pratique_CREDIT_CARD_FRAUD.csv
+Base_dados/original/Base_M43_Pratique_CREDIT_CARD_FRAUD.csv
+Base_dados/tratados/TREATED_CREDIT_CARD_FRAUD.csv
+Base_dados/tratados/ENGINEERING_CREDIT_CARD_FRAUD.csv
