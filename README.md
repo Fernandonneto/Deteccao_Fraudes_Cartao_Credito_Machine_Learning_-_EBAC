@@ -7,3 +7,5 @@ Projeto final da EBAC, para desenvolver todos o processos de um cientista de dad
 OBJETIVOS...
 
 Desenvolver um modelo que minimize falsos positivos e negativos, garantindo a eficácia na detecção de fraudes. 
+
+DO MODELO DE REGRESSÃO LOGISTICA O EXPERIMENTO QUE MAIS SE DESTACOU FOI O "III. Experimento C — Penalização de peso das classes"
