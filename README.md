@@ -14,6 +14,6 @@ Desenvolver um modelo que minimize falsos positivos e negativos, garantindo a ef
 - DO MODELO DE XGBOOST O EXPERIMENTO QUE MAIS SE DESTACOU FOI O "Experimento C (Penalização de peso das classes com scale_pos_weight=10) foi indiscutivelmente o melhor modelo da série do XGBoost. Ele venceu em todas as métricas principais de equilíbrio e capacidade de generalização, atendendo diretamente ao objetivo do stakeholder de minimizar simultaneamente falsos positivos e falsos negativos."
 
 **Melhores experimentos dos modelos da base com engenharia de atributos**
+- DO MODELO DE REGRESSÃO LOGISTICA O EXPERIMENTO QUE MAIS SE DESTACOU FOI O "III. Experimento C — Penalização de peso das classes"
 - 
--
 -
