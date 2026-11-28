@@ -15,5 +15,5 @@ Desenvolver um modelo que minimize falsos positivos e negativos, garantindo a ef
 
 **Melhores experimentos dos modelos da base com engenharia de atributos**
 - DO MODELO DE REGRESSÃO LOGISTICA O EXPERIMENTO QUE MAIS SE DESTACOU FOI O "III. Experimento C — Penalização de peso das classes"
+-  DO MODELO DE RANDOM FOREST O EXPERIMENTO QUE MAIS SE DESTACOU FOI O "II. Experimento B — SMOTE"
 - 
--
